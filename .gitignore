@@ -1,0 +1,25 @@
+# Python & virtual environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local AI skill clones & scratch
+.skills/
+.env
+*.log
+
+# Runtime DB, secrets, and user-uploaded evidence/documents
+trustlens.db
+trustlens.db-*
+storage/.secret_key
+storage/documents/
+storage/evidence/
+storage/qrs/
+
+# OS & IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
